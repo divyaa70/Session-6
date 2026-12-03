@@ -54,6 +54,6 @@ src/*.o
 src/*.so
 src/*.dll
 
-#data sets
-dataA.csv
-dataB.csv
+#data sets R Session 6
+read.csv ("dataA.csv")
+read.csv ("dataB.csv")
