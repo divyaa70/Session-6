@@ -1,4 +1,5 @@
 DataB <- read.csv("dataB.csv")
 
-hist(DataB$deaths)
+hist(DataB$population_2019)
+
 
